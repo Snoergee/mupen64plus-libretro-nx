@@ -475,7 +475,7 @@ static void* EmuThreadFunction(void* param)
             while (reg_id == 0)
             {
 #ifdef __MINGW32__
-                rand_s(&reg_id);
+                reg_id = rand();
 #else
                 reg_id = rand();
 #endif

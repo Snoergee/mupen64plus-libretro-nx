@@ -182,6 +182,7 @@ const input_plugin_functions dummy_input = {
     dummy_ClearVRUWords,
     dummy_SetVRUWordMask
 };
+DEFINE_INPUT(input);
 #endif
 
 static AUDIO_INFO audio_info;
